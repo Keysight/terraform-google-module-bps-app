@@ -28,7 +28,7 @@ MachineType must be one of the following types:
 }
 
 variable "MarketplaceImageName" {
-	default = "keysight-breakingpoint-virtual-controller-26-1-10-52"
+	default = "keysight-breakingpoint-virtual-controller-26-6-21-8"
 	description = "Identifier for image"
 	type = string
 }
@@ -92,7 +92,7 @@ variable "UserProjectTag" {
 }
 
 variable "Version" {
-	default = "26.1.0"
+	default = "26.6.0"
 	description = "Versioning of the application using the deployment"
 	type = string
 }
