@@ -19,5 +19,5 @@ locals {
 	UserProjectTag = var.UserProjectTag
 	Version = var.Version
 	ZoneName = var.ZoneName
-	init_cli = base64gzip(var.init_cli)
+	init_cli = var.init_cli
 }

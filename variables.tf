@@ -106,7 +106,7 @@ variable "ZoneName" {
 variable "init_cli" {
 	default = <<-EOF
 #!/bin/bash -xe
-BLADE_IPS=(10.0.10.11)
+cat /etc/bps_ova
     EOF
 	type = string
 }
